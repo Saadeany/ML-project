@@ -1,0 +1,6 @@
+ Food Recognition: 
+b) Dataset: https://www.kaggle.com/datasets/dansbecker/food-101
+
+Healthcare Insurance Expenses 
+ Link: https://www.kaggle.com/datasets/arunjangir245/healthcare-insurance
+	expenses/data  
